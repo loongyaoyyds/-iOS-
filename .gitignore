@@ -7,3 +7,7 @@ node_modules/
 *.bak
 .vscode/
 .idea/
+.Trash/
+~/.Trash
+.Trash/
+~/.Trash
