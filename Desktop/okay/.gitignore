@@ -1,0 +1,179 @@
+# Xcode
+.DS_Store
+*.xcodeproj/
+build/
+DerivedData/
+*.xcworkspace/
+!Pods/
+
+# Swift Package Manager
+.Package/
+.build/
+swiftpm-build/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/
+**/Carthage/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/README.md
+
+# App Store
+*.ipa
+*.dSYM.zip
+*.dSYM/
+
+# Xcode User Data
+*.xcuserstate
+*.xcuserdatad/
+*.xcactivitylog
+
+# iOS Simulator
+*.app/
+*.appex/
+*.framework/
+*.xctest/
+*.xctrunner/
+*.xcresult/
+*.moved-aside/
+*.pbxuser/
+*.mode1v3/
+*.mode2v3/
+*.perspectivev3/
+*.pbxuser/
+*.perspectivev3/
+
+# Temporary files
+*.swp
+*~.nib
+*.pyc
+__pycache__/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Logs
+logs
+*.log
+
+# System files
+Thumbs.db
+ehthumbs_vista.db
+$RECYCLE.BIN/
+node_modules/
+vendor/bundle/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build artifacts
+*.o
+*.so
+*.dll
+*.exe
+*.out
+*.a
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# OSX
+.Spotlight-V100
+.Trashes
+Icon?
+._*
+
+# macOS specific
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with blank
+.Icon
+
+# Thumbnails
+._*
+
+# Files that might appear on external volumes
+.DS_Store
+.DS_Store?
+
+# Compiled Python files
+*.pyc
+*.pyo
+__pycache__/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Local development
+local_settings.py
+secrets.json
+config/local.py
+
+# Temporary files created by Atom
+*.tmp
+*.bak
+*.swp
+*~
+
+# Sublime Text
+.cache
+.project
+*.sublime-workspace
+
+# Vim
+.swp
+.swo
+
+# JetBrains IDEs
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+.vscode/
+.history
+.codeium/
+.vscode-test/
+
+# Miscellaneous
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Firebase
+.firebase/
+
+# Fastlane screenshots and metadata
+screenshots/
+metadata/
+test_results/
+
+# Xcode derived data
+Library/Developer/Xcode/DerivedData/
+Library/Caches/com.apple.dt.Xcode/
