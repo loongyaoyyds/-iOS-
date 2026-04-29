@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-04-28T00:00:00Z",
+  "courses": [
+    {
+      "title": "Level 1 初级英语课程",
+      "description": "初级 - 基础词汇和语法，包含10个单元，50个课时的完整学习内容",
+      "difficulty": "Level 1",
+      "icon": "book.fill",
+      "color": "FF6B6B",
+      "order": 1,
+      "units": []
+    },
+    {
+      "title": "Level 2 中级英语课程",
+      "description": "中级 - 日常会话和表达，包含10个单元，50个课时的完整学习内容",
+      "difficulty": "Level 2",
+      "icon": "graduationcap.fill",
+      "color": "4ECDC4",
+      "order": 2,
+      "units": []
+    },
+    {
+      "title": "Level 3 高级英语课程",
+      "description": "高级 - 复杂表达和专业话题，包含10个单元，50个课时的完整学习内容",
+      "difficulty": "Level 3",
+      "icon": "brain.head.profile",
+      "color": "45B7D1",
+      "order": 3,
+      "units": []
+    }
+  ]
+}
